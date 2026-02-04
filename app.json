@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "Mise",
+    "slug": "mise",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "scheme": "mise",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1B5E20"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.garydbutler.mise",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Mise needs camera access to scan your fridge and pantry items.",
+        "NSPhotoLibraryUsageDescription": "Mise needs photo library access to select food photos."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1B5E20"
+      },
+      "package": "com.garydbutler.mise",
+      "permissions": ["android.permission.CAMERA"]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow Mise to access your camera to scan food items."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow Mise to access your photos to identify food items."
+        }
+      ]
+    ]
+  }
+}
